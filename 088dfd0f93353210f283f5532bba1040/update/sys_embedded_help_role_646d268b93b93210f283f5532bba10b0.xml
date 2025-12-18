@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_479665_devops_0.Devtest" name="x_479665_devops_0.Devtest">210d6a4b93b93210f283f5532bba104f</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>dev_user_1</sys_created_by>
+        <sys_created_on>2025-12-18 13:10:18</sys_created_on>
+        <sys_id>646d268b93b93210f283f5532bba10b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>210d6a4b93b93210f283f5532bba104f</sys_name>
+        <sys_package display_value="DevOps Git Demo App" source="x_479665_devops_0">088dfd0f93353210f283f5532bba1040</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DevOps Git Demo App">088dfd0f93353210f283f5532bba1040</sys_scope>
+        <sys_update_name>sys_embedded_help_role_646d268b93b93210f283f5532bba10b0</sys_update_name>
+        <sys_updated_by>dev_user_1</sys_updated_by>
+        <sys_updated_on>2025-12-18 13:10:18</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

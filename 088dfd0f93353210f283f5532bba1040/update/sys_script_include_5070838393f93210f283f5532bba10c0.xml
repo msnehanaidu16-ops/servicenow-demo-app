@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_479665_devops_0.Dev2_Test_SI</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>Dev2_Test_SI</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var Dev2_Test_SI = Class.create();
+Dev2_Test_SI.prototype = {
+    initialize: function() {},
+    type: 'Dev2_Test_SI'
+};
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>dev_user_2</sys_created_by>
+        <sys_created_on>2025-12-18 14:35:44</sys_created_on>
+        <sys_id>5070838393f93210f283f5532bba10c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dev2_Test_SI</sys_name>
+        <sys_package display_value="DevOps Git Demo App" source="x_479665_devops_0">088dfd0f93353210f283f5532bba1040</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="DevOps Git Demo App">088dfd0f93353210f283f5532bba1040</sys_scope>
+        <sys_update_name>sys_script_include_5070838393f93210f283f5532bba10c0</sys_update_name>
+        <sys_updated_by>dev_user_2</sys_updated_by>
+        <sys_updated_on>2025-12-18 14:35:44</sys_updated_on>
+    </sys_script_include>
+</record_update>
